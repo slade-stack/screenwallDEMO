@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Screen Wall</title>
+  <meta name="description" content="A wall of screens. Click one." />
+  <meta name="theme-color" content="#06070a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" />
+  <script type="module" crossorigin src="./assets/index-BfaRZcFU.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D-0EKLYO.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- Invisible scroll runway: its height drives the camera (set from main.js) -->
+  <div id="scroll-space" aria-hidden="true"></div>
+
+  <!-- Hero copy under the 3D title; fades out as you scroll in -->
+  <div id="hero-copy" aria-hidden="true">
+    <p id="hero-tagline">A wall of screens. Scroll in.</p>
+    <div id="hero-arrow"></div>
+  </div>
+
+  <!-- Loader: shown until the manifest and first video frames are ready -->
+  <div id="loader" aria-live="polite">
+    <div class="loader-ring"></div>
+    <div class="loader-text"><span id="loader-pct">0</span><span class="pct">%</span></div>
+  </div>
+
+  <!-- Top chrome: real HTML, so it's crisp, accessible and indexable -->
+  <header id="chrome">
+    <a id="brand" href="./">SCREEN<span>WALL</span></a>
+    <div id="chrome-right">
+      <button id="audio-toggle" type="button" aria-pressed="false" hidden>Audio off</button>
+      <span id="hint">Scroll</span>
+    </div>
+  </header>
+
+  <!-- Detail overlay: filled from projects.json when a screen is opened -->
+  <section id="detail" aria-hidden="true">
+    <button id="detail-close" type="button" aria-label="Back to the wall"><span class="k">Esc</span> Back</button>
+    <div id="detail-body">
+      <p id="detail-kicker"></p>
+      <h1 id="detail-title"></h1>
+      <p id="detail-blurb"></p>
+      <a id="detail-link" target="_blank" rel="noopener" hidden>Open project <span class="arr">&rarr;</span></a>
+    </div>
+  </section>
+
+  <!-- Crawlable list of projects. Hidden visually; search engines and screen readers still see it. -->
+  <nav id="sitemap" aria-label="Projects"><ul></ul></nav>
+
+</body>
+</html>

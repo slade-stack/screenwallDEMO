@@ -1,0 +1,80 @@
+{
+  "site": {
+    "title": "Screen Wall",
+    "brand": "SCREEN<span>WALL</span>",
+    "heroText": "SCREENWALL",
+    "heroVideo": "videos/hero.mp4",
+    "tagline": "A wall of screens. Scroll in.",
+    "audio": "audio/ambient.mp3",
+
+    "look": {
+      "viewpoint": "outside",
+      "screensPerTurn": 5,
+      "verticalGap": 0.5,
+      "ringRadius": 7.2,
+      "column": true,
+      "accent": "#7ee8fa",
+      "accent2": "#9d7bff",
+      "nebula": ["#1a1f5e", "#4a1d6b", "#0e6a78", "#7a2a5a"],
+      "bloom": 0.6,
+      "introSeconds": 2.6
+    }
+  },
+
+  "projects": [
+    {
+      "title": "Signal One",
+      "kicker": "Placeholder 01",
+      "video": "videos/placeholder-01.mp4",
+      "blurb": "This one has a sub-menu: drill in and the screen itself becomes the menu. Move the pointer over it, or use the arrow keys.",
+      "link": "https://example.com",
+      "accent": "#7ee8fa",
+      "items": [
+        { "label": "Case study", "link": "https://example.com/case-study" },
+        { "label": "Live site", "link": "https://example.com" },
+        { "label": "Behind the scenes", "link": "https://example.com/making-of" }
+      ]
+    },
+    {
+      "title": "Signal Two",
+      "kicker": "Placeholder 02",
+      "video": "videos/placeholder-02.mp4",
+      "blurb": "Short, muted loops work best: 10 to 15 seconds, 1280x720, H.264, around 1 to 3 MB each.",
+      "accent": "#9d7bff"
+    },
+    {
+      "title": "Signal Three",
+      "kicker": "Placeholder 03",
+      "video": "videos/placeholder-03.mp4",
+      "blurb": "Menu items without a link are headings. Everything on the surface ripples.",
+      "accent": "#ff7bd1",
+      "items": [
+        { "label": "Chapter one" },
+        { "label": "Reel", "link": "https://example.com/reel" },
+        { "label": "Stills", "link": "https://example.com/stills" },
+        { "label": "Credits", "link": "https://example.com/credits" }
+      ]
+    },
+    {
+      "title": "Signal Four",
+      "kicker": "Placeholder 04",
+      "video": "videos/placeholder-04.mp4",
+      "blurb": "Add or remove entries in projects.json and the corkscrew re-spaces itself. No code changes.",
+      "accent": "#ffb07b"
+    },
+    {
+      "title": "Signal Five",
+      "kicker": "Placeholder 05",
+      "video": "videos/placeholder-05.mp4",
+      "blurb": "Run npm run check to make sure every video listed here actually exists.",
+      "accent": "#7bffb0"
+    },
+    {
+      "title": "Missing Signal",
+      "kicker": "Placeholder 06",
+      "video": "videos/this-file-does-not-exist.mp4",
+      "blurb": "This one points at a file that isn't there on purpose, so you can see what a missing video looks like: NO SIGNAL static instead of a black hole. Delete this entry when you're done looking.",
+      "accent": "#ff6b6b"
+    }
+  ]
+}
